@@ -1,0 +1,52 @@
+[
+  {
+    "file": "sample_1_hi_thank_you_01.npy",
+    "shape": [
+      60,
+      258
+    ],
+    "true_label": "Hi, thank you!",
+    "predicted_label": "Hi, thank you!",
+    "confidence": 0.9998
+  },
+  {
+    "file": "sample_2_hi_i_am_cycling_01.npy",
+    "shape": [
+      60,
+      258
+    ],
+    "true_label": "Hi, I am cycling.",
+    "predicted_label": "Hi, I am cycling.",
+    "confidence": 0.9993
+  },
+  {
+    "file": "sample_3_thank_you_for_the_fish_01.npy",
+    "shape": [
+      60,
+      258
+    ],
+    "true_label": "Thank you for the fish.",
+    "predicted_label": "Thank you for the fish.",
+    "confidence": 0.9997
+  },
+  {
+    "file": "sample_4_i_saw_a_cow_while_cycling_01.npy",
+    "shape": [
+      60,
+      258
+    ],
+    "true_label": "I saw a cow while cycling.",
+    "predicted_label": "I saw a cow while cycling.",
+    "confidence": 0.9998
+  },
+  {
+    "file": "sample_5_thank_you_have_a_safe_flight_01.npy",
+    "shape": [
+      60,
+      258
+    ],
+    "true_label": "Thank you, have a safe flight.",
+    "predicted_label": "Thank you, have a safe flight.",
+    "confidence": 0.9996
+  }
+]

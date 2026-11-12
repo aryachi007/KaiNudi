@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nb-black: #000000;
+  --nb-white: #ffffff;
+  --nb-canvas: #f4f4f0;
+  --nb-yellow: #ffe800;
+  --nb-blue: #2563eb;
+  --nb-orange: #ff5c00;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    background-color: var(--nb-canvas);
+    color: var(--nb-black);
+    font-family: 'Public Sans', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@media (pointer: fine) {
+  *,
+  *::before,
+  *::after {
+    cursor: none !important;
+  }
+}
+
+@layer components {
+  .nb-card {
+    @apply border-[3px] border-black bg-white shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] rounded-none;
+  }
+
+  .nb-btn {
+    font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    @apply border-[3px] border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] rounded-none font-bold transition-transform duration-75 active:translate-x-[4px] active:translate-y-[4px] active:shadow-[0px_0px_0px_0px_rgba(0,0,0,1)] disabled:opacity-45 disabled:pointer-events-none;
+  }
+
+  .nb-btn-sm {
+    font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    @apply border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] rounded-none font-bold transition-transform duration-75 active:translate-x-[3px] active:translate-y-[3px] active:shadow-[0px_0px_0px_0px_rgba(0,0,0,1)] disabled:opacity-45 disabled:pointer-events-none;
+  }
+
+  .nb-input {
+    @apply border-[3px] border-black bg-white rounded-none text-black placeholder-neutral-500 focus:outline-none focus:bg-[#FFE800]/25;
+  }
+}

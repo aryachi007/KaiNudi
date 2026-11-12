@@ -1,0 +1,35 @@
+{
+  "labels": [
+    "Hi, thank you!",
+    "Hi, I am cycling.",
+    "Thank you for the fish.",
+    "Hi, look at the plane.",
+    "I saw a cow while cycling.",
+    "Hi, look at the fish.",
+    "Thank you, have a safe flight.",
+    "There is a cow and a fish.",
+    "I NEED TO MEET THE DOCTOR"
+  ],
+  "id_to_label": {
+    "0": "Hi, thank you!",
+    "1": "Hi, I am cycling.",
+    "2": "Thank you for the fish.",
+    "3": "Hi, look at the plane.",
+    "4": "I saw a cow while cycling.",
+    "5": "Hi, look at the fish.",
+    "6": "Thank you, have a safe flight.",
+    "7": "There is a cow and a fish.",
+    "8": "I NEED TO MEET THE DOCTOR"
+  },
+  "label_to_id": {
+    "Hi, thank you!": 0,
+    "Hi, I am cycling.": 1,
+    "Thank you for the fish.": 2,
+    "Hi, look at the plane.": 3,
+    "I saw a cow while cycling.": 4,
+    "Hi, look at the fish.": 5,
+    "Thank you, have a safe flight.": 6,
+    "There is a cow and a fish.": 7,
+    "I NEED TO MEET THE DOCTOR": 8
+  }
+}

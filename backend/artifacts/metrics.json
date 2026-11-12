@@ -1,0 +1,127 @@
+{
+  "top1_accuracy": 1.0,
+  "top3_accuracy": 1.0,
+  "per_sentence_accuracy": {
+    "Hi, thank you!": 1.0,
+    "Hi, I am cycling.": 1.0,
+    "Thank you for the fish.": 1.0,
+    "Hi, look at the plane.": 1.0,
+    "I saw a cow while cycling.": 1.0,
+    "Hi, look at the fish.": 1.0,
+    "Thank you, have a safe flight.": 1.0,
+    "There is a cow and a fish.": 1.0
+  },
+  "per_class_accuracy": {
+    "Hi, thank you!": 1.0,
+    "Hi, I am cycling.": 1.0,
+    "Thank you for the fish.": 1.0,
+    "Hi, look at the plane.": 1.0,
+    "I saw a cow while cycling.": 1.0,
+    "Hi, look at the fish.": 1.0,
+    "Thank you, have a safe flight.": 1.0,
+    "There is a cow and a fish.": 1.0
+  },
+  "confusion_matrix": [
+    [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15
+    ]
+  ],
+  "labels": [
+    "Hi, thank you!",
+    "Hi, I am cycling.",
+    "Thank you for the fish.",
+    "Hi, look at the plane.",
+    "I saw a cow while cycling.",
+    "Hi, look at the fish.",
+    "Thank you, have a safe flight.",
+    "There is a cow and a fish."
+  ],
+  "inference_latency_ms": 0.865,
+  "sequence_length": 60,
+  "feature_dim": 258,
+  "normalization": "shoulder_midpoint_and_width",
+  "num_train_sequences": 480,
+  "num_test_sequences": 120,
+  "raw_train_clips_per_sign": 36,
+  "raw_test_clips_per_sign": 9,
+  "epochs": 45,
+  "final_train_loss": 0.0005,
+  "final_train_accuracy": 1.0
+}
