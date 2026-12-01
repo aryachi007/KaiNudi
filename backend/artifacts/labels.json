@@ -8,7 +8,9 @@
     "Hi, look at the fish.",
     "Thank you, have a safe flight.",
     "There is a cow and a fish.",
-    "I NEED TO MEET THE DOCTOR"
+    "Hi HOW ARE YOU ?",
+    "I WANT TO MEET THE DOCTOR",
+    "MY NAME IS ARYAN"
   ],
   "id_to_label": {
     "0": "Hi, thank you!",
@@ -19,7 +21,9 @@
     "5": "Hi, look at the fish.",
     "6": "Thank you, have a safe flight.",
     "7": "There is a cow and a fish.",
-    "8": "I NEED TO MEET THE DOCTOR"
+    "8": "Hi HOW ARE YOU ?",
+    "9": "I WANT TO MEET THE DOCTOR",
+    "10": "MY NAME IS ARYAN"
   },
   "label_to_id": {
     "Hi, thank you!": 0,
@@ -30,6 +34,8 @@
     "Hi, look at the fish.": 5,
     "Thank you, have a safe flight.": 6,
     "There is a cow and a fish.": 7,
-    "I NEED TO MEET THE DOCTOR": 8
+    "Hi HOW ARE YOU ?": 8,
+    "I WANT TO MEET THE DOCTOR": 9,
+    "MY NAME IS ARYAN": 10
   }
 }
